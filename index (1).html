@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impulsa Digital | Contenido para negocios</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="Contenido profesional para redes sociales de pequeños negocios. Diseños, publicaciones, historias y calendarios de contenido.">
+<style>
+:root{--bg:#f7f8fc;--dark:#101828;--muted:#667085;--primary:#635bff;--primary2:#7c3aed;--white:#fff;--border:#e4e7ec;--shadow:0 18px 45px rgba(16,24,40,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--dark);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:1.25rem}.logo span{color:var(--primary)}
+nav{display:flex;gap:24px;align-items:center;font-size:.94rem;color:#475467}
+nav a:hover{color:var(--primary)}
+.btn{display:inline-block;padding:12px 19px;border-radius:11px;background:var(--primary);color:white;font-weight:700;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(99,91,255,.25)}
+.btn.secondary{background:white;color:var(--primary);border:1px solid #d9d6ff}
+.hero{padding:92px 0 75px;background:linear-gradient(135deg,#fff 0%,#f2f0ff 100%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}
+.badge{display:inline-block;background:#eceaff;color:#5148d8;padding:7px 12px;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(2.5rem,5vw,4.7rem);line-height:1.04;letter-spacing:-.05em;margin-bottom:22px}
+.hero p{font-size:1.12rem;color:var(--muted);max-width:650px;margin-bottom:30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.mockup{background:#111827;border-radius:25px;padding:14px;box-shadow:var(--shadow);transform:rotate(1deg)}
+.screen{background:white;border-radius:17px;padding:24px;min-height:360px}
+.screen-top{height:12px;width:75%;background:#e9e7ff;border-radius:20px;margin-bottom:22px}
+.screen-title{font-size:1.8rem;font-weight:800;line-height:1.15;margin-bottom:15px}
+.card-row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.mini-card{padding:18px;border:1px solid var(--border);border-radius:15px;background:#fafafa}
+.mini-card b{display:block;margin-bottom:5px}.mini-card span{color:var(--muted);font-size:.86rem}
+section{padding:82px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 45px}.section-head h2{font-size:2.25rem;line-height:1.15;margin-bottom:12px}.section-head p{color:var(--muted)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature,.step,.audience,.faq{background:white;border:1px solid var(--border);border-radius:18px;padding:27px;box-shadow:0 8px 25px rgba(16,24,40,.04)}
+.icon{font-size:1.7rem;margin-bottom:12px}.feature h3{margin-bottom:8px}.feature p,.step p,.audience p{color:var(--muted)}
+.pricing{background:#fff}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.price-card{border:1px solid var(--border);border-radius:20px;padding:30px;background:white;position:relative}
+.price-card.recommended{border:2px solid var(--primary);box-shadow:var(--shadow)}
+.ribbon{position:absolute;top:-13px;right:20px;background:var(--primary);color:white;border-radius:999px;padding:5px 12px;font-size:.78rem;font-weight:800}
+.price{font-size:2.4rem;font-weight:850;margin:10px 0}.price small{font-size:.9rem;color:var(--muted);font-weight:500}
+.price-card ul{list-style:none;margin:20px 0 25px}.price-card li{padding:7px 0;color:#475467}.price-card li::before{content:"✓";color:var(--primary);font-weight:800;margin-right:9px}
+.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work{height:220px;border-radius:18px;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;color:white;overflow:hidden;position:relative;background:linear-gradient(145deg,#171c2f,#635bff)}
+.work:nth-child(2){background:linear-gradient(145deg,#0f766e,#14b8a6)}
+.work:nth-child(3){background:linear-gradient(145deg,#7c2d12,#f97316)}
+.work:nth-child(4){background:linear-gradient(145deg,#312e81,#8b5cf6)}
+.work:nth-child(5){background:linear-gradient(145deg,#334155,#64748b)}
+.work:nth-child(6){background:linear-gradient(145deg,#14532d,#22c55e)}
+.work:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.12);right:-30px;top:-30px}
+.work b{font-size:1.35rem;position:relative}.work span{opacity:.85;position:relative}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step strong{display:block;color:var(--primary);font-size:.85rem;margin-bottom:7px}
+.audiences{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.audience{text-align:center;padding:22px}
+.faqs{display:grid;grid-template-columns:1fr 1fr;gap:15px}.faq h3{font-size:1rem;margin-bottom:7px}.faq p{color:var(--muted);font-size:.94rem}
+.about{background:#101828;color:white}.about p{color:#cbd5e1;max-width:760px;margin:0 auto;text-align:center;font-size:1.08rem}
+.contact{background:linear-gradient(135deg,#f1efff,#fff)}
+.contact-box{background:white;border:1px solid var(--border);border-radius:22px;padding:35px;max-width:800px;margin:auto;box-shadow:var(--shadow)}
+form{display:grid;gap:15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+input,textarea,select{width:100%;padding:13px 14px;border:1px solid #d0d5dd;border-radius:10px;font:inherit;background:white}
+textarea{min-height:130px;resize:vertical}
+footer{background:#0b1220;color:#98a2b3;padding:30px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-row b{color:white}
+@media(max-width:800px){nav{display:none}.hero-grid,.pricing-grid,.grid-3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.audiences{grid-template-columns:1fr 1fr}.portfolio{grid-template-columns:1fr 1fr}.faqs{grid-template-columns:1fr}.hero{padding-top:60px}.two{grid-template-columns:1fr}.footer-row{flex-direction:column;text-align:center}}
+@media(max-width:520px){.portfolio{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero h1{font-size:2.55rem}}
+</style>
+<style>
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:50;background:#25D366;color:#fff;padding:13px 18px;border-radius:999px;font-weight:800;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.whatsapp-float:hover{transform:translateY(-2px)}
+.social-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;justify-content:center}
+.social-links a{padding:9px 13px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--dark);font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#inicio">Impulsa<span>Digital</span></a>
+    <nav>
+      <a href="#servicios">Servicios</a><a href="#paquetes">Paquetes</a><a href="#portafolio">Portafolio</a><a href="#nosotros">Nosotros</a><a href="#contacto" class="btn">Contactar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+<div class="container hero-grid">
+<div>
+<span class="badge">Contenido digital para pequeños negocios</span>
+<h1>Haz que tu negocio destaque en redes sociales.</h1>
+<p>Creamos contenido profesional, organizado y adaptado a tu negocio para que mantengas tus redes activas mientras te concentras en hacer crecer tu empresa.</p>
+<div class="actions"><a class="btn" href="#contacto">Solicitar información</a><a class="btn secondary" href="#portafolio">Ver portafolio</a></div>
+</div>
+<div class="mockup"><div class="screen">
+<div class="screen-top"></div>
+<div class="screen-title">Tu marca.<br>Tu contenido.<br>Más presencia.</div>
+<p style="color:#667085">Diseños, publicaciones e historias preparados para tus redes.</p>
+<div class="card-row"><div class="mini-card"><b>12</b><span>Publicaciones</span></div><div class="mini-card"><b>8</b><span>Historias</span></div><div class="mini-card"><b>1</b><span>Calendario mensual</span></div><div class="mini-card"><b>100%</b><span>Digital</span></div></div>
+</div></div>
+</div>
+</section>
+
+<section id="servicios">
+<div class="container">
+<div class="section-head"><h2>Tu negocio necesita contenido. Nosotros nos encargamos.</h2><p>Una solución sencilla para mantener una presencia digital profesional y constante.</p></div>
+<div class="grid-3">
+<div class="feature"><div class="icon">🎨</div><h3>Diseños profesionales</h3><p>Publicaciones visuales adaptadas a la identidad de tu negocio.</p></div>
+<div class="feature"><div class="icon">📱</div><h3>Contenido para redes</h3><p>Ideas y textos preparados para Instagram y Facebook.</p></div>
+<div class="feature"><div class="icon">📅</div><h3>Organización</h3><p>Calendario de contenido para saber qué publicar y cuándo hacerlo.</p></div>
+</div>
+</div>
+</section>
+
+<section class="pricing" id="paquetes">
+<div class="container">
+<div class="section-head"><h2>Paquetes simples y transparentes</h2><p>Empieza con el paquete que mejor se adapte a las necesidades actuales de tu negocio.</p></div>
+<div class="pricing-grid">
+<div class="price-card"><h3>Básico</h3><p>Ideal para comenzar</p><div class="price">$75 <small>/ proyecto</small></div><ul><li>8 publicaciones</li><li>4 historias</li><li>Textos para publicaciones</li><li>Calendario de contenido</li><li>Entrega digital</li></ul><a class="btn" href="#contacto">Quiero este paquete</a></div>
+<div class="price-card recommended"><span class="ribbon">RECOMENDADO</span><h3>Profesional</h3><p>Para mantener tus redes activas</p><div class="price">$125 <small>/ mes</small></div><ul><li>12 publicaciones</li><li>8 historias</li><li>Textos para publicaciones</li><li>Calendario mensual</li><li>Diseños personalizados</li><li>Revisión de contenido</li></ul><a class="btn" href="#contacto">Me interesa</a></div>
+<div class="price-card"><h3>Premium</h3><p>Para una mayor presencia</p><div class="price">$175 <small>/ mes</small></div><ul><li>16 publicaciones</li><li>12 historias</li><li>Textos para publicaciones</li><li>Calendario mensual</li><li>Diseños personalizados</li><li>Adaptación multiplataforma</li><li>Revisión y ajustes</li></ul><a class="btn" href="#contacto">Solicitar Premium</a></div>
+</div>
+</div>
+</section>
+
+<section id="portafolio">
+<div class="container">
+<div class="section-head"><h2>Portafolio</h2><p>Ejemplos de conceptos visuales para distintos tipos de negocios.</p></div>
+<div class="portfolio">
+<div class="work"><b>CAFETERÍA</b><span>Promoción de producto</span></div>
+<div class="work"><b>RESTAURANTE</b><span>Contenido promocional</span></div>
+<div class="work"><b>BARBERÍA</b><span>Servicio destacado</span></div>
+<div class="work"><b>TIENDA DE ROPA</b><span>Nueva colección</span></div>
+<div class="work"><b>GIMNASIO</b><span>Contenido motivacional</span></div>
+<div class="work"><b>TECNOLOGÍA</b><span>Producto destacado</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-head"><h2>Trabajar con nosotros es sencillo</h2><p>Un proceso claro desde el primer contacto hasta la entrega.</p></div>
+<div class="steps">
+<div class="step"><strong>01</strong><h3>Cuéntanos</h3><p>Explícanos qué hace tu negocio y qué necesitas comunicar.</p></div>
+<div class="step"><strong>02</strong><h3>Preparamos</h3><p>Creamos diseños y textos adaptados a tu marca.</p></div>
+<div class="step"><strong>03</strong><h3>Revisas</h3><p>Revisas el material y solicitas los ajustes incluidos.</p></div>
+<div class="step"><strong>04</strong><h3>Recibes</h3><p>Te entregamos el contenido organizado y listo para usar.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-head"><h2>Diseñado para pequeños negocios</h2><p>Podemos adaptar el contenido a diferentes tipos de emprendimientos.</p></div>
+<div class="audiences">
+<div class="audience">☕<p>Cafeterías</p></div><div class="audience">🍔<p>Restaurantes</p></div><div class="audience">💈<p>Barberías</p></div><div class="audience">💇<p>Peluquerías</p></div><div class="audience">👕<p>Tiendas de ropa</p></div><div class="audience">🏋️<p>Gimnasios</p></div><div class="audience">🏠<p>Inmobiliarias</p></div><div class="audience">📱<p>Tecnología</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-head"><h2>Preguntas frecuentes</h2></div>
+<div class="faqs">
+<div class="faq"><h3>¿Necesito tener muchos seguidores?</h3><p>No. El servicio está pensado para ayudarte a mejorar la presencia digital de tu negocio.</p></div>
+<div class="faq"><h3>¿Tengo que aparecer en los diseños?</h3><p>No. Podemos trabajar con productos, fotografías, logotipo y recursos de tu negocio.</p></div>
+<div class="faq"><h3>¿Puedo solicitar cambios?</h3><p>Sí. Los paquetes incluyen una etapa de revisión para realizar ajustes.</p></div>
+<div class="faq"><h3>¿Trabajan con negocios pequeños?</h3><p>Sí. Nuestro objetivo es ayudar a pequeños negocios y emprendimientos.</p></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="nosotros">
+<div class="container">
+<div class="section-head" style="margin-bottom:20px"><h2 style="color:white">Ayudamos a negocios a crecer en el mundo digital</h2></div>
+<p>Somos un servicio enfocado en ayudar a negocios y emprendimientos a mejorar su presencia en redes sociales mediante contenido atractivo, organizado y adaptado a sus objetivos.</p>
+</div>
+</section>
+
+<section class="contact" id="contacto">
+<div class="container">
+<div class="section-head"><h2>¿Listo para mejorar tus redes?</h2><p>Cuéntanos sobre tu negocio y te explicaremos qué opción puede adaptarse mejor a tus necesidades.</p></div>
+<div class="contact-box">
+<form onsubmit="sendForm(event)">
+<div class="two"><input id="name" required placeholder="Tu nombre"><input id="business" required placeholder="Nombre del negocio"></div>
+<div class="two"><input id="phone" required placeholder="WhatsApp"><input id="email" type="email" required placeholder="Correo electrónico"></div>
+<select id="type" required><option value="">Tipo de negocio</option><option>Restaurante / Cafetería</option><option>Barbería / Peluquería</option><option>Tienda</option><option>Gimnasio</option><option>Inmobiliaria</option><option>Otro</option></select>
+<textarea id="message" required placeholder="¿Qué necesitas para tus redes sociales?"></textarea>
+<button class="btn" type="submit">Solicitar información por WhatsApp</button>
+<p id="status" style="color:#667085;font-size:.9rem;text-align:center"></p>
+<div class="social-links">
+<a href="mailto:TU_CORREO@ejemplo.com">📧 Correo</a>
+<a href="https://instagram.com/TU_USUARIO" target="_blank" rel="noopener">📷 Instagram</a>
+<a href="https://facebook.com/TU_USUARIO" target="_blank" rel="noopener">📘 Facebook</a>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<a class="whatsapp-float" href="https://wa.me/593983737295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20contenido%20digital." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">💬 WhatsApp</a>
+
+<footer><div class="container footer-row"><b>ImpulsaDigital</b><span>Contenido digital para negocios · © 2026</span></div></footer>
+
+<script>
+// ================= CONTACTO =================
+// REEMPLAZA estos valores antes de publicar.
+const WHATSAPP_NUMBER = "593983737295"; // Ej.: 593991234567, sin + ni espacios
+const BUSINESS_EMAIL = "TU_CORREO@ejemplo.com";
+
+function sendForm(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  const business=document.getElementById('business').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const type=document.getElementById('type').value;
+  const message=document.getElementById('message').value.trim();
+  const text=`Hola, soy ${name}. Tengo el negocio "${business}" (${type}). Mi WhatsApp es ${phone}. Necesito: ${message}`;
+  const status=document.getElementById('status');
+  if(WHATSAPP_NUMBER === "593983737295"){
+    status.textContent='Configura WHATSAPP_NUMBER en el código para activar el envío por WhatsApp.';
+    return;
+  }
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`,'_blank','noopener');
+}
+</script>
+</body>
+</html>
